@@ -1,7 +1,7 @@
 {
   "common": {
     "name": "aura",
-    "version": "1.26.3",
+    "version": "1.26.4-pr1123.0",
     "readme": "https://hdering.github.io/ioBroker.aura/",
     "titleLang": {
       "en": "Aura",
